@@ -1,0 +1,1 @@
+Fetches a remote tsconfig JSON over an HTTP URL, maps proxy rule aliases, and writes each resolved target as a line-buffered key=value pair.
